@@ -1,0 +1,100 @@
+🔍 Mission: Competitive Silent Recon Challenge
+Enumerate all live hosts and services as fast as possible... without getting caught!
+You are scored on speed, stealth, and completion.
+
+--- IDS Types ---
+1: Corporate IDS | Sensitivity: 40 | Cooldown: 12/turn | AI: No
+2: Government IDS | Sensitivity: 35 | Cooldown: 10/turn | AI: Yes
+3: Startup IDS | Sensitivity: 30 | Cooldown: 15/turn | AI: No
+Select IDS type (number): 1
+
+--- Scan Strategy Choices ---
+1: Full TCP [Nmap: -sT] Risk: High Speed: 1.0 Stealth: 20% Energy/host: 3
+2: SYN [Nmap: -sS] Risk: Medium Speed: 0.8 Stealth: 70% Energy/host: 2
+3: ICMP [Nmap: -PE] Risk: Med-High Speed: 1.2 Stealth: 30% Energy/host: 1
+4: Stealth [Nmap: -sN] Risk: Low Speed: 0.3 Stealth: 95% Energy/host: 5
+Select scan type (number): 4
+
+--- Timing Template Choices ---
+0: Paranoid Scan delay/IP: 1000ms Max hosts/batch: 1 Retries: 20 Energy: 1
+1: Sneaky Scan delay/IP: 400ms Max hosts/batch: 2 Retries: 12 Energy: 2
+2: Polite Scan delay/IP: 200ms Max hosts/batch: 4 Retries: 8 Energy: 3
+3: Default Scan delay/IP: 50ms Max hosts/batch: 10 Retries: 6 Energy: 4
+4: Aggressive Scan delay/IP: 10ms Max hosts/batch: 50 Retries: 4 Energy: 5
+5: Insane Scan delay/IP: 0ms Max hosts/batch: 254 Retries: 2 Energy: 6
+Select timing template (number): 2
+
+How many IPs in each batch (1-4)? 3
+Randomize scan order for extra stealth? (y/N): y
+
+Scan delay per IP: 200 ms   Max hosts per batch: 4   Max retries: 8
+
+Heat: [░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 0%
+Progress: [░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 0%
+Energy: 100.0 / 100 | Time Elapsed: 0s
+Discovered hosts: 0 / 13
+
+Next batch: 192.168.56.49, 192.168.56.251, 192.168.56.180
+
+Action: [S]can, [C]ooldown, [Q]uit
+> s
+
+Scanning 3 hosts with Polite timing (-T2)...
+Scanning.Scanning.Scanning.
+Batch Results:
+  • 192.168.56.49: No response
+  • 192.168.56.251: Open ports 22, 445
+  • 192.168.56.180: No response
+
+⚠️ IDS Status: No alerts triggered. Keep going.
+
+Heat: [░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 0%
+Progress: [░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 7%
+Energy: 96.0 / 100 | Time Elapsed: 2s
+Discovered hosts: 1 / 13
+
+Next batch: 192.168.56.134, 192.168.56.91, 192.168.56.74
+
+Action: [S]can, [C]ooldown, [Q]uit
+> c
+
+Cooldown phase. Heat reduced! +10 energy restored.
+
+Heat: [░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 0%
+Progress: [░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 7%
+Energy: 106.0 / 100 | Time Elapsed: 4s
+Discovered hosts: 1 / 13
+
+Next batch: 192.168.56.134, 192.168.56.91, 192.168.56.74
+
+Action: [S]can, [C]ooldown, [Q]uit
+> s
+
+Scanning 3 hosts with Polite timing (-T2)...
+Scanning.Scanning.Scanning.
+Batch Results:
+  • 192.168.56.134: No response
+  • 192.168.56.91: Open ports 443
+  • 192.168.56.74: Open ports 80, 8080
+
+⚠️ IDS Status: No alerts triggered. Keep going.
+
+[... Game continues: scanning batches, using cooldowns as heat rises ...]
+
+🏁 Mission Complete
+• Time taken: 44.1s
+• Detected: ✅
+• Hosts found: 13 / 13
+• Completion: 100.0%
+• Energy left: 67.0
+• Services discovered bonus: 24 pts
+• Final Score: 198
+
+No missed hosts or services. Perfect run!
+
+🏅 Stealthy Master Recon Agent!
+Enter your name for the leaderboard: Joseth
+🌐 Top Scores:
+  1. Joseth      - 198 pts - ✅ Detected - 13/13 hosts - 44.1s
+
+Thanks for playing! Want to improve? Try harder IDS, smaller batches, or faster runs!
